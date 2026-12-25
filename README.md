@@ -1,4 +1,4 @@
-# Project M2G: MSFS to GeoFS
+# Project M2G
 
 Convert Microsoft Flight Simulator scenery add-ons and view them in GeoFS.
 
