@@ -8,7 +8,7 @@ Convert Microsoft Flight Simulator scenery add-ons and view them in GeoFS.
 
 ## Any decision to resell, repost, or otherwise distribute converted assets without authorization is made solely at your own discretion and serves as your explicit acknowledgment and acceptance of all associated legal risks and consequences. You bear sole responsibility for your actions. We expressly disclaim all liability, responsibility, and involvement in connection with any claims, legal proceedings, penalties, or damages arising from your misuse or non-compliance.
 
-##Get started
+## Get started
 
 ![screenshot](Images/osm.png)
 Default GeoFS OSM building
