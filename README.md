@@ -2,6 +2,8 @@
 
 Convert Microsoft Flight Simulator scenery add-ons and view them in GeoFS.
 
+**PLEASE USE THE SCENERY THAT YOU HAVE BEEN APPROVED TO USE"
+
 ![screenshot](Images/osm.png)
 Default GeoFS OSM building
 ![screenshot](Images/entirere.png)
