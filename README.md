@@ -2,6 +2,11 @@
 
 Convert Microsoft Flight Simulator scenery add-ons and view them in GeoFS.
 
+![screenshot](Images/osm.png)
+Default GeoFS OSM building
+![screenshot](Images/entirere.png)
+Converted MSFS scenery in GeoFS
+
 ## Download
 1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G.exe).
 2. Download ProjectM2G.exe
