@@ -73,4 +73,6 @@ Load the file again each time you reopen or refresh GeoFS.
 ![screenshot](Images/skyb.png)
 ![screenshot](Images/hall.png)
 
+[VHHH Airport in the image](https://flightsim.to/addon/122199/vhhh-hong-kong-international-airport)
+
 2026 Project M2G©
