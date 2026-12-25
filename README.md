@@ -7,7 +7,7 @@ Default GeoFS OSM building
 ![screenshot](Images/entirere.png)
 Converted MSFS scenery in GeoFS
 
-## Download
+## Download(For Windows)
 1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G.exe).
 2. Download ProjectM2G.exe
 3. Click `Download raw file`
@@ -18,6 +18,14 @@ Converted MSFS scenery in GeoFS
 **Windows warning:** the `.exe` isn't code-signed, so Windows may say it protected your PC. If you got it from the link above, click **More info**, then **Run anyway**.
 
 **Nothing opens?** The `.exe` needs [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/), which most Windows 10 and 11 PCs already have.
+
+## Download(For Mac)
+1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G-for-mac.zip).
+2. Download ProjectM2G-for-mac.zip
+3. Click `Download raw file`
+4. Extract the file
+5. The application shoud be in `project M2G.app > Contents > MacOS`
+**Mac version is NOT tested, so I'm not sure it work or not.**
 
 ## Before you start
 You need an **extracted** MSFS scenery add-on (not a .zip) that you're allowed to convert.
