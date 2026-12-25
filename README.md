@@ -5,7 +5,8 @@ Convert Microsoft Flight Simulator scenery add-ons and view them in GeoFS.
 ## Download
 1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G.exe).
 2. Download ProjectM2G.exe
-3. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser if you haven't.
+3. Click `Download raw file`
+4. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser if you haven't.
 
 **To open it:** double-click the file.
 
