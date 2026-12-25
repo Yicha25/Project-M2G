@@ -25,6 +25,7 @@ Converted MSFS scenery in GeoFS
 3. Click `Download raw file`
 4. Extract the file
 5. The application shoud be in `project M2G.app > Contents > MacOS`
+
 **Mac version is NOT tested, so I'm not sure it work or not.**
 
 ## Before you start
