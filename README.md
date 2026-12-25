@@ -61,5 +61,8 @@ Load the file again each time you reopen or refresh GeoFS.
 - Models that aren't included in the add-on, such as MSFS built-ins, won't appear.
 - Runways, taxiways and ground markings aren't converted.
 
+## Photos
+![screenshot](Images/entire.png)
+
 ## Terms
 For personal use only. No pirated scenery, and don't share converted files without the author's written permission.
