@@ -16,9 +16,9 @@ Default GeoFS OSM building
 Converted MSFS scenery in GeoFS
 
 ## Download(For Windows)
-1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G.exe).
-2. Download ProjectM2G.exe
-3. Click `Download raw file`
+1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G-for-windows.zip).
+2. Download ProjectM2G-for-windows.zip
+3. Extract the file
 4. Install [Tampermonkey](https://www.tampermonkey.net/) in your browser if you haven't.
 
 **To open it:** double-click the file.
@@ -30,9 +30,8 @@ Converted MSFS scenery in GeoFS
 ## Download(For Mac)
 1. Go to the [download page](https://github.com/Yicha25/Project-M2G/blob/main/ProjectM2G-for-mac.zip).
 2. Download ProjectM2G-for-mac.zip
-3. Click `Download raw file`
-4. Extract the file
-5. The application shoud be in `project M2G.app > Contents > MacOS`
+3. Extract the file
+4. The application shoud be in `project M2G.app > Contents > MacOS`
 
 **Mac version is NOT tested, so I'm not sure it work or not.**
 
@@ -92,4 +91,4 @@ Load the file again each time you reopen or refresh GeoFS.
 
 [VHHH Airport in the image](https://flightsim.to/addon/122199/vhhh-hong-kong-international-airport)
 
-2026 Project M2G©
+2026© Project M2G
