@@ -63,6 +63,10 @@ Load the file again each time you reopen or refresh GeoFS.
 
 ## Photos
 ![screenshot](Images/entire.png)
+![screenshot](Images/full.png)
+![screenshot](Images/t1.png)
+![screenshot](Images/skyb.png)
+![screenshot](Images/hall.png)
 
 ## Terms
 For personal use only. No pirated scenery, and don't share converted files without the author's written permission.
