@@ -35,7 +35,7 @@ The most detailed version of each model is picked automatically.
 
 ## 2. Set up GeoFS (only once)
 1. Open Tampermonkey and create a new script. In Chrome, you may also need to turn on **Allow User Scripts** for Tampermonkey.
-2. Open `M2G-GeoFS-loader.user.js` with Notepad and copy everything, `M2G-GeoFS-loader.user.js` can be found in `M2G-Scenery` under the output scenery folder
+2. Open `M2G-GeoFS-loader.user.js` with Notepad and copy everything, `M2G-GeoFS-loader.user.js` can be found in `M2G-Scenery` under the output scenery folder or [here] (https://github.com/Yicha25/Project-M2G/blob/main/M2G-GeoFS-loader.user.js)
 3. Delete everything in the new script, paste, and save.
 
 ## 3. Load your scenery
