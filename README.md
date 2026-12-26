@@ -90,6 +90,7 @@ Load the file again each time you reopen or refresh GeoFS.
 ![screenshot](Images/hall.png)
 
 ## Credit
-[VHHH Airport by AndyTheAussies in "flightsim.to". All rights to the original scenery belong to its author; if you would like these images removed, please open an issue.](https://flightsim.to/addon/122199/vhhh-hong-kong-international-airport)
+[VHHH Airport by AndyTheAussies in "flightsim.to".](https://flightsim.to/addon/122199/vhhh-hong-kong-international-airport)
+All rights to the original scenery belong to its author; if you would like these images removed, please open an issue.
 
 2026© Project M2G
